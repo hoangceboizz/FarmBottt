@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  font-size: clamp(24px, 5vw, 36px);
+  margin: 20px 0 10px;
+}
+
+#mqtt-status, #loading {
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 15px;
+  padding: 15px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+canvas {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+}
+
+button{
+    margin-right: 10px;
+    background-color: rgb(7, 167, 7);
+    border: none;
+    cursor: pointer;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
